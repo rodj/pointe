@@ -84,7 +84,11 @@ Cadence articles:
 - `pointe-for-adult-beginners.html` — published November 22, 2026 (a Sunday; Robert asked for it immediately rather than waiting for Wednesday, after a 2.5-week gap)
 
 ### Remaining drafts in `articles/drafts/`:
-- (none — draft new articles to continue the Wednesday cadence)
+- `where-does-the-elastic-go-on-pointe-shoes.html` — publish next (targets ribbon/elastic search queries)
+- `what-are-pointe-shoes-made-of.html` — publish about two weeks after that (targets materials/construction queries)
+
+Both drafts already contain the analytics tag and the full nav (including a link to themselves); when publishing, still
+fix the stylesheet path (`../../style.css` → `../style.css`), add their nav link and homepage card to the other pages, and add a sitemap entry.
 
 ### Publishing checklist (each article):
 1. Copy from `articles/drafts/` to `articles/`
