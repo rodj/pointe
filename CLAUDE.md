@@ -81,6 +81,7 @@ Cadence articles:
 
 - `strengthening-exercises-for-pointe.html` — published October 15, 2026 (after a two-month gap)
 - `pointe-dance-bag-checklist.html` — published November 4, 2026 (after a three-week gap)
+- `pointe-for-adult-beginners.html` — published November 22, 2026 (a Sunday; Robert asked for it immediately rather than waiting for Wednesday, after a 2.5-week gap)
 
 ### Remaining drafts in `articles/drafts/`:
 - (none — draft new articles to continue the Wednesday cadence)
