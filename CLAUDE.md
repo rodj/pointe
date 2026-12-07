@@ -99,7 +99,8 @@ fix the stylesheet path (`../../style.css` → `../style.css`), add their nav li
 4. Add nav link to all existing pages
 5. Add homepage card to `index.html`
 6. Add entry to `sitemap.xml`
-7. Commit and push
+7. Any page with Amazon links needs the `<p class="disclosure">` line under its `<h2>`, and every page keeps the Associates line in its footer
+8. Commit and push
 
 ## Git Policy
 
