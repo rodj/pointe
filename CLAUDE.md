@@ -39,6 +39,8 @@ Therefore:
 - `_config.yml` — Jekyll config; its `exclude:` list keeps non-website files off the live site
 - Business plan and work log live in the private `rodj/pointe-docs` repo (`C:\src\pointe-docs`)
 
+Logging: none (static site, no running code)
+
 ## Tech Stack
 
 - Plain HTML/CSS (no build tools, no frameworks)
@@ -82,12 +84,12 @@ Cadence articles:
 - `strengthening-exercises-for-pointe.html` — published October 15, 2026 (after a two-month gap)
 - `pointe-dance-bag-checklist.html` — published November 4, 2026 (after a three-week gap)
 - `pointe-for-adult-beginners.html` — published November 22, 2026 (a Sunday; Robert asked for it immediately rather than waiting for Wednesday, after a 2.5-week gap)
+- `where-does-the-elastic-go-on-pointe-shoes.html` — published December 7, 2026 (with a holiday refresh of the gift guide)
 
 ### Remaining drafts in `articles/drafts/`:
-- `where-does-the-elastic-go-on-pointe-shoes.html` — publish next (targets ribbon/elastic search queries)
-- `what-are-pointe-shoes-made-of.html` — publish about two weeks after that (targets materials/construction queries)
+- `what-are-pointe-shoes-made-of.html` — publish next, about December 23 (targets materials/construction queries)
 
-Both drafts already contain the analytics tag and the full nav (including a link to themselves); when publishing, still
+The draft already contains the analytics tag and the full nav (including a link to itself); when publishing, still
 fix the stylesheet path (`../../style.css` → `../style.css`), add their nav link and homepage card to the other pages, and add a sitemap entry.
 
 ### Publishing checklist (each article):
