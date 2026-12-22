@@ -85,12 +85,10 @@ Cadence articles:
 - `pointe-dance-bag-checklist.html` — published November 4, 2026 (after a three-week gap)
 - `pointe-for-adult-beginners.html` — published November 22, 2026 (a Sunday; Robert asked for it immediately rather than waiting for Wednesday, after a 2.5-week gap)
 - `where-does-the-elastic-go-on-pointe-shoes.html` — published December 7, 2026 (with a holiday refresh of the gift guide)
+- `what-are-pointe-shoes-made-of.html` — published December 22, 2026
 
 ### Remaining drafts in `articles/drafts/`:
-- `what-are-pointe-shoes-made-of.html` — publish next, about December 23 (targets materials/construction queries)
-
-The draft already contains the analytics tag and the full nav (including a link to itself); when publishing, still
-fix the stylesheet path (`../../style.css` → `../style.css`), add their nav link and homepage card to the other pages, and add a sitemap entry.
+- None. The next article needs writing (idea: pointe shoe shank strength guide).
 
 ### Publishing checklist (each article):
 1. Copy from `articles/drafts/` to `articles/`
