@@ -99,6 +99,7 @@ Cadence articles:
 6. Add entry to `sitemap.xml`
 7. Any page with Amazon links needs the `<p class="disclosure">` line under its `<h2>`, and every page keeps the Associates line in its footer
 8. Commit and push
+9. Once the article returns 200 on the live site, request indexing in Search Console (property `https://www.pointe.com/`). Claude does this: start a second session with `/rjco PT` with `+playwright-google` under a different session name, and hand it the article URL. Needs RCM18; if it hits a sign-in page or CAPTCHA, ask Robert.
 
 ## Git Policy
 
